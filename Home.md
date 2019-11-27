@@ -15,4 +15,5 @@ create forms using entity models and annotations:
 ### Data - wiki >
 access android shared prefrences, create easy http requests and get result as raw text, JSONObject or data model.
 ### Custom dialogs - wiki >
+info, ask and input dialog
 ### Other code utils - wiki >
