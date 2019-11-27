@@ -1,6 +1,6 @@
 ## XUIFramwork
 
-#### Recycler adapters - wiki >
+#### Recycler adapters - [wiki >](https://github.com/ehsanhvd/XUIFramework/wiki)
 pre-made common types of recycler adapters, like pagination adapter, multiselection adapter, etc. 
 #### Custom views - wiki >
 extended android views to use them easily or use custom fonts, such as easy spinner, image pickers, expandable layout, etc.
