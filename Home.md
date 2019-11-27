@@ -8,6 +8,7 @@ extended android views to use them easily or use custom fonts, such as easy spin
 easily create forms:
 
 `Form.with(activity, yourLinearLayoutOrViewGroup).editText("text 1").row().checkbox("check box").finish()`
+
 #### Auto Form - wiki >
 create forms using entity models and annotations:
 
