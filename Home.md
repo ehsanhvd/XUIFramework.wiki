@@ -14,3 +14,5 @@ create forms using entity models and annotations:
 `data class Person(@Input(displayName = "name hint") var name: String)`
 ### Data - wiki >
 access android shared prefrences, create easy http requests and get result as raw text, JSONObject or data model.
+### Custom dialogs - wiki >
+### Other code utils - wiki >
